@@ -1,0 +1,45 @@
+body{
+  margin:0; height:100vh; overflow:hidden;
+  display:flex; flex-direction:column; align-items:center; justify-content:center;
+  font-family:Arial; text-align:center;
+  background:
+    radial-gradient(circle at 20% 30%, rgba(255,0,150,.7), transparent 40%),
+    radial-gradient(circle at 80% 20%, rgba(150,0,255,.6), transparent 40%),
+    radial-gradient(circle at 60% 80%, rgba(0,100,255,.5), transparent 45%),
+    #12002b;
+}
+.estrella{position:absolute;background:white;border-radius:50%;animation:brillar 1.5s infinite alternate}
+@keyframes brillar{from{opacity:.2}to{opacity:1}}
+
+#flores{
+  width:320px; border-radius:25px;
+  box-shadow:0 0 35px #ff4fd8;
+  animation:flotar 3s ease-in-out infinite;
+}
+@keyframes flotar{
+  0%{transform:translateY(0) rotate(-2deg) scale(1)}
+  50%{transform:translateY(-18px) rotate(2deg) scale(1.04)}
+  100%{transform:translateY(0) rotate(-2deg) scale(1)}
+}
+
+button{
+  margin-top:25px; padding:16px 30px; border:none; border-radius:50px;
+  background:#ff2e88; color:white; font-size:22px; cursor:pointer;
+  box-shadow:0 0 25px #ff2e88;
+}
+
+#sorpresa{display:none; flex-direction:column; align-items:center}
+#corazon{
+  font-size:220px; line-height:1;
+  filter:drop-shadow(0 0 25px #ff2e88);
+  animation:girar 3s linear infinite;
+}
+@keyframes girar{
+  from{transform:rotateY(0deg) scale(1)}
+  50%{transform:rotateY(180deg) scale(1.1)}
+  to{transform:rotateY(360deg) scale(1)}
+}
+#frase{
+  color:white; font-size:28px; margin-top:30px; min-height:40px;
+  text-shadow:0 0 10px #ff4fd8,0 0 25px #ff4fd8;
+}
